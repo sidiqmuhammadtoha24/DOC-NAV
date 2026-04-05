@@ -1,0 +1,14 @@
+# Secrets & credentials
+backend/token.json
+backend/client_secret_*.json
+
+# Python
+__pycache__/
+*.pyc
+backend/venv/
+
+# Database
+*.db
+
+# Environment
+.env
